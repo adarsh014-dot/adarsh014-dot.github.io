@@ -533,6 +533,15 @@ code {
   margin-bottom: 1.05rem;
 }
 
+.project-body > p.build-note {
+  margin: -0.45rem 0 1.05rem;
+  padding-left: 0.7rem;
+  border-left: 2px solid #cfe6df;
+  color: #5b6470;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
 .pill {
   flex-shrink: 0;
   padding: 0.22rem 0.65rem;
