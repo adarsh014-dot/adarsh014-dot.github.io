@@ -810,19 +810,6 @@ code {
   color: var(--ink);
 }
 
-/* Reveal on scroll */
-
-.reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.55s ease, transform 0.55s ease;
-}
-
-.reveal.is-visible {
-  opacity: 1;
-  transform: none;
-}
-
 /* Responsive */
 
 @media (max-width: 920px) {
@@ -919,10 +906,5 @@ code {
   *::after {
     transition: none !important;
     animation: none !important;
-  }
-
-  .reveal {
-    opacity: 1;
-    transform: none;
   }
 }

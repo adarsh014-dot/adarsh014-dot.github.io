@@ -27,23 +27,3 @@ if (toggle && links) {
     if (event.key === "Escape") closeMenu();
   });
 }
-
-const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-if (!reduceMotion && "IntersectionObserver" in window) {
-  const sections = document.querySelectorAll(".section-head, .about-grid, .project-card, .skill-group, .timeline-item, .contact-card");
-  sections.forEach((element) => element.classList.add("reveal"));
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    },
-    { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
-  );
-
-  sections.forEach((element) => observer.observe(element));
-}
