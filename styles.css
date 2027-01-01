@@ -629,6 +629,10 @@ code {
   background: linear-gradient(140deg, #19213e 0%, #34457a 55%, #8f9fe0 100%);
 }
 
+.media-connectiq {
+  background: linear-gradient(140deg, #0b1f2a 0%, #0f5b5e 55%, #5fd4c4 100%);
+}
+
 .art-mark {
   position: relative;
   z-index: 1;
